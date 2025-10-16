@@ -1,0 +1,15 @@
+C:\Users\Dell\Documents\Demo_Web_Shop_Project\src\test\java\pageObject\BasePage.java
+C:\Users\Dell\Documents\Demo_Web_Shop_Project\src\test\java\pageObject\HomePage.java
+C:\Users\Dell\Documents\Demo_Web_Shop_Project\src\test\java\pageObject\LoginPage.java
+C:\Users\Dell\Documents\Demo_Web_Shop_Project\src\test\java\pageObject\LogoutPage.java
+C:\Users\Dell\Documents\Demo_Web_Shop_Project\src\test\java\pageObject\MyAccountPage.java
+C:\Users\Dell\Documents\Demo_Web_Shop_Project\src\test\java\pageObject\RegistrationPage.java
+C:\Users\Dell\Documents\Demo_Web_Shop_Project\src\test\java\testBase\BaseClass.java
+C:\Users\Dell\Documents\Demo_Web_Shop_Project\src\test\java\testCases\TC001_Registration.java
+C:\Users\Dell\Documents\Demo_Web_Shop_Project\src\test\java\testCases\TC002_Login.java
+C:\Users\Dell\Documents\Demo_Web_Shop_Project\src\test\java\testCases\TC003_LoginDDT.java
+C:\Users\Dell\Documents\Demo_Web_Shop_Project\src\test\java\utilities\ExcelUtility.java
+C:\Users\Dell\Documents\Demo_Web_Shop_Project\src\test\java\utilities\ExtentListener.java
+C:\Users\Dell\Documents\Demo_Web_Shop_Project\src\test\java\utilities\ExtentReportManager.java
+C:\Users\Dell\Documents\Demo_Web_Shop_Project\src\test\java\utilities\ExtentReportUtility.java
+C:\Users\Dell\Documents\Demo_Web_Shop_Project\src\test\java\utilities\LoginDataProvider.java
