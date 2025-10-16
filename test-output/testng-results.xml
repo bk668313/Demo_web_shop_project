@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+<testng-results ignored="0" total="1" passed="0" failed="0" skipped="1">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2025-10-16T12:28:36 EDT" name="Suite" finished-at="2025-10-16T12:29:11 EDT" duration-ms="34459">
+  <suite started-at="2025-10-16T18:34:40 EDT" name="Suite" finished-at="2025-10-16T18:34:45 EDT" duration-ms="4871">
     <groups>
-      <group name="Regression">
-        <method signature="TC001_Registration.verify_registration()[pri:0, instance:testCases.TC001_Registration@11dee337]" name="verify_registration" class="testCases.TC001_Registration"/>
-      </group> <!-- Regression -->
+      <group name="sanity">
+        <method signature="TC004_AddToCart.verify_Addtocart()[pri:0, instance:testCases.TC004_AddToCart@55f3c410]" name="verify_Addtocart" class="testCases.TC004_AddToCart"/>
+      </group> <!-- sanity -->
     </groups>
-    <test started-at="2025-10-16T12:28:36 EDT" name="Test" finished-at="2025-10-16T12:29:11 EDT" duration-ms="34459">
-      <class name="testCases.TC001_Registration">
-        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC001_Registration@11dee337]" started-at="2025-10-16T12:28:37 EDT" name="setup" finished-at="2025-10-16T12:28:59 EDT" duration-ms="22793" status="PASS">
+    <test started-at="2025-10-16T18:34:40 EDT" name="Test" finished-at="2025-10-16T18:34:45 EDT" duration-ms="4871">
+      <class name="testCases.TC004_AddToCart">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC004_AddToCart@55f3c410]" started-at="2025-10-16T18:34:40 EDT" name="setup" finished-at="2025-10-16T18:34:45 EDT" duration-ms="4548" status="FAIL">
           <params>
             <param index="0">
               <value>
@@ -23,18 +23,86 @@
               </value>
             </param>
           </params>
+          <exception class="java.lang.NullPointerException">
+            <message>
+              <![CDATA[Cannot invoke "String.equalsIgnoreCase(String)" because the return value of "java.util.Properties.getProperty(String)" is null]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.NullPointerException: Cannot invoke "String.equalsIgnoreCase(String)" because the return value of "java.util.Properties.getProperty(String)" is null
+at testBase.BaseClass.setup(BaseClass.java:50)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:188)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.NullPointerException -->
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="verify_registration()[pri:0, instance:testCases.TC001_Registration@11dee337]" started-at="2025-10-16T12:28:59 EDT" name="verify_registration" finished-at="2025-10-16T12:29:09 EDT" duration-ms="9782" status="PASS">
+        <test-method signature="verify_Addtocart()[pri:0, instance:testCases.TC004_AddToCart@55f3c410]" started-at="2025-10-16T18:34:45 EDT" name="verify_Addtocart" finished-at="2025-10-16T18:34:45 EDT" duration-ms="0" status="SKIP">
+          <exception class="java.lang.NullPointerException">
+            <message>
+              <![CDATA[Cannot invoke "String.equalsIgnoreCase(String)" because the return value of "java.util.Properties.getProperty(String)" is null]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.NullPointerException: Cannot invoke "String.equalsIgnoreCase(String)" because the return value of "java.util.Properties.getProperty(String)" is null
+at testBase.BaseClass.setup(BaseClass.java:50)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:188)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.NullPointerException -->
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- verify_registration -->
-        <test-method is-config="true" signature="teardown()[pri:0, instance:testCases.TC001_Registration@11dee337]" started-at="2025-10-16T12:29:09 EDT" name="teardown" finished-at="2025-10-16T12:29:11 EDT" duration-ms="1370" status="PASS">
+        </test-method> <!-- verify_Addtocart -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:testCases.TC004_AddToCart@55f3c410]" started-at="2025-10-16T18:34:45 EDT" name="teardown" finished-at="2025-10-16T18:34:45 EDT" duration-ms="0" status="SKIP">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- teardown -->
-      </class> <!-- testCases.TC001_Registration -->
+      </class> <!-- testCases.TC004_AddToCart -->
     </test> <!-- Test -->
   </suite> <!-- Suite -->
 </testng-results>

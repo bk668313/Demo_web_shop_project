@@ -80,6 +80,7 @@ public class ExtentReportManager implements ITestListener {
 		test.log(Status.FAIL, result.getName()+" got failed");
 		test.log(Status.INFO, result.getThrowable().getMessage());
 		
+		
 		try
 		{
 			String imgPath=new BaseClass().capturescreen(result.getName());
@@ -89,7 +90,9 @@ public class ExtentReportManager implements ITestListener {
 		{
 			e1.printStackTrace();
 		}
+		
 	}
+	
 			
 	public void onTestSkipped(ITestResult result)
 	{

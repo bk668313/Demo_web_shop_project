@@ -3,13 +3,13 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="testCases.TC001_Registration">
+      <class name="testCases.TC004_AddToCart">
         <methods>
           <include name="teardown"/>
-          <include name="verify_registration"/>
+          <include name="verify_Addtocart"/>
           <include name="setup"/>
         </methods>
-      </class> <!-- testCases.TC001_Registration -->
+      </class> <!-- testCases.TC004_AddToCart -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

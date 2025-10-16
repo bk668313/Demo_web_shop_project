@@ -19,7 +19,11 @@ public class HomePage extends BasePage{
 	   WebElement lnkRegister;
 	
 	@FindBy(xpath="//a[normalize-space()='Log in']")
+	
 	WebElement lnklogin;
+	
+	  @FindBy(xpath = "//ul[@class='top-menu']//a[contains(text(),'Computers')]")
+	    WebElement lnkComputers;
 	
 	//action
 	
@@ -33,7 +37,9 @@ public class HomePage extends BasePage{
 		lnklogin.click();
 	}
 	
-	
+	public void clickComputers() {
+        lnkComputers.click();
+    }
 	
 	
 	
